@@ -1,0 +1,41 @@
+.technicianlogin{
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+}
+
+.loginhead{
+    color: blue;
+    font-size: 30px;
+    text-align: center
+}
+
+.loginitems{
+    margin: 20px;
+    margin-top: 40px;
+}
+
+.loginitem{
+    font-size: 20px;
+}
+
+.logininput{
+    width: 250px;
+    height: 30px;
+}
+
+.status{
+    color: red;
+}
+
+.loginsubmit{
+    background-color: blue;
+    color: white;
+    width: 150px;
+    height: 40px;
+    border-radius: 20px;
+}
+
+.loginsubmit:hover{
+    cursor: pointer;
+}

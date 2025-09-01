@@ -1,0 +1,49 @@
+.final{
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+}
+
+.final2{
+ border-style: solid;
+    border-width: 1px;
+    box-shadow: 2px 2px 2px blue;
+    padding: 30px;
+    border-radius: 20px;
+}
+
+.finalhead{
+    font-size: 40px;
+    margin-bottom: 70px;
+    margin-right: 30px;
+    margin-left: 10px;
+}
+
+.finalitems{
+    display: grid;
+    grid-template-columns: 400px 400px;
+    justify-content:space-around;
+}
+
+.finalitem{
+    font-size: 18px;
+    background-color: rgb(226, 226, 226);
+    margin-left: 30px;
+    height: 40px;
+    text-align: center;
+}
+
+.back{
+    margin-right: 10px;
+}
+
+.back:hover{
+    cursor: pointer;
+    background-color: lightgray;
+    border-radius: 20px;
+}
+
+.finalitem2{
+    font-size: 20px;
+    margin-left: 30px;
+}
