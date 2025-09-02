@@ -35,12 +35,10 @@ const DentistLoginPage=()=>{
     const nav=useNavigate()
 
     function submitfun(e){
-        console.log(storedata)
-         e.preventDefault();
+        e.preventDefault();
         setEmailstatus(false)
         setPasswordstatus(false)
         const result=storedata.find(i=>i.email==userdata.email || i.password==userdata.password)
-        console.log(userdata)
         if(result.email==userdata.email){
             if(result.password==userdata.password){
                  nav("/patientdetails")
